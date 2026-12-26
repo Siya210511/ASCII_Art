@@ -3,6 +3,10 @@
 A 3D rotating donut made out of colored ASCII characters, built with **Python**, **NumPy**, and **Pygame**.
 
 ## Demo
+
+*Click on the image below to watch the demo on YouTube:*
+
+
 [![Watch the demo](https://img.youtube.com/vi/puFOn7qnSng/0.jpg)](https://youtu.be/puFOn7qnSng)
 
 ## Features
